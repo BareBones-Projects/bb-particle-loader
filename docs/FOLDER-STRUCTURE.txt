@@ -1,6 +1,5 @@
 CHANGELOG.md
 README.md
-alt-productions-bb-particle-loader.md
 assets/skull.png
 assets/skull.svg
 assets/title.svg
