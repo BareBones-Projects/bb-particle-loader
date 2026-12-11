@@ -1,10 +1,8 @@
-# src
-Description: production index for src.
-Update this index with every PR affecting this folder. Preserve the skull source and single-play behavior.
+# Production notes
+Description: inventory and maintenance instructions for src/.
+
+- `src/alt-productions-src.md`: Documentation; update with related changes.
+- `src/app.js`: Production source or configuration; edit only for versioned changes.
+- `src/pile.js`: Production source or configuration; edit only for versioned changes.
 
 © 2026 BareBones Projects®. All rights reserved. Client logos, brand marks, and featured project deliverables remain the property of their respective owners.
-
-## Files
-- `src/alt-productions-src.md`: Documentation; edit when related behavior changes.
-- `src/app.js`: Project source or configuration; review and test before changing.
-- `src/pile.js`: Project source or configuration; review and test before changing.

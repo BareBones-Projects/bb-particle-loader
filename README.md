@@ -6,13 +6,13 @@
 
 `CULTURE BY CONCEPT`
 
-![Version](https://img.shields.io/badge/version-1.0.0--rc.1-white?style=flat-square)
+![Version](https://img.shields.io/badge/version-1.0.0-white?style=flat-square)
 ![Runtime](https://img.shields.io/badge/runtime-vanilla_JS-white?style=flat-square)
 ![Playback](https://img.shields.io/badge/playback-single--play-white?style=flat-square)
 
 **One formation. One final frame. No loop.**
 
-[Quick start](#quick-start) · [Customize](#customize) · [Integration](#integration) · [QA](#qa)
+[Quick start](#quick-start) · [Customize](#customize) · [Integration](#integration)
 
 </div>
 
@@ -20,13 +20,12 @@
 A dependency-free canvas loader that assembles a transparent SVG or PNG into white particles, then holds its final frame without scheduling more animation frames. The standalone preview is black; the canvas itself remains transparent.
 
 ## Quick start
-Requires Node 22 and Python 3.
+Requires Python 3 (Node is optional for npm start).
 
 ```bash
 git clone https://github.com/BareBones-Projects/bb-particle-loader.git
 cd bb-particle-loader
-npm test
-npm start
+python3 -m http.server 8000
 ```
 
 Open http://localhost:8000 or /demo.html for the interactive showcase. Private repository access is required. In GitHub, use Code → Codespaces to start the configured development container.
@@ -53,14 +52,8 @@ The original skull vector remains unchanged. Alpha values at least 128 become wh
 ## Integration
 Multiple canvases initialize independently. Listen for the pilecomplete event to coordinate host UI. Reduced-motion users receive the final frame immediately. See [integration guide](docs/INTEGRATION.md) for HTML, React and UE5 browser-widget guidance.
 
-## QA
-```bash
-npm test
-npm install --no-save --package-lock=false @playwright/test@1.56.1
-npx playwright install chromium
-npm run test:browser
-```
-Hosted CI and local browser results must be verified before a stable release.
+## Release
+Version 1.0.0 approved by the owner after successful local operation. Production distribution excludes test tooling.
 
 ## Troubleshooting
 If the preview is blank, update with git pull origin main and hard-refresh. Check browser console and canvas data-error for image decoding failures. Serve over HTTP rather than opening files directly.

@@ -1,9 +1,7 @@
-# .devcontainer
-Description: production index for .devcontainer.
-Update this index with every PR affecting this folder. Preserve the skull source and single-play behavior.
+# Production notes
+Description: inventory and maintenance instructions for .devcontainer/.
+
+- `.devcontainer/alt-productions-.devcontainer.md`: Documentation; update with related changes.
+- `.devcontainer/devcontainer.json`: Production source or configuration; edit only for versioned changes.
 
 © 2026 BareBones Projects®. All rights reserved. Client logos, brand marks, and featured project deliverables remain the property of their respective owners.
-
-## Files
-- `.devcontainer/alt-productions-.devcontainer.md`: Documentation; edit when related behavior changes.
-- `.devcontainer/devcontainer.json`: Project source or configuration; review and test before changing.

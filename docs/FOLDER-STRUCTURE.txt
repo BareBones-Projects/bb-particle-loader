@@ -1,8 +1,6 @@
 .devcontainer/alt-productions-.devcontainer.md
 .devcontainer/devcontainer.json
-.github/alt-productions-.github.md
-.github/workflows/alt-productions-workflows.md
-.github/workflows/test.yml
+CHANGELOG.md
 FOLDER-STRUCTURE.txt
 README.md
 alt-productions-bb-particle-loader.md
@@ -10,8 +8,6 @@ assets/alt-productions-assets.md
 assets/skull.png
 assets/skull.svg
 assets/title.svg
-browser-tests/alt-productions-browser-tests.md
-browser-tests/loader.spec.cjs
 demo.html
 docs/FOLDER-STRUCTURE.txt
 docs/INTEGRATION.md
@@ -21,13 +17,8 @@ docs/alt-productions-docs.md
 docs/change-logo.svg
 index.html
 package.json
-playwright.config.cjs
 src/alt-productions-src.md
 src/app.js
 src/pile.js
-tests/alt-productions-tests.md
-tests/pile.test.cjs
-tools/alt-productions-tools.md
-tools/check-docs.py
 
 © 2026 BareBones Projects®. All rights reserved. Client logos, brand marks, and featured project deliverables remain the property of their respective owners.

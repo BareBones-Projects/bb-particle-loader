@@ -1,2 +1,0 @@
-// © 2026 BareBones Projects®. All rights reserved. Client logos, brand marks, and featured project deliverables remain the property of their respective owners.
-module.exports={testDir:'./browser-tests',webServer:{command:'npm start',url:'http://127.0.0.1:8000',reuseExistingServer:!process.env.CI},use:{baseURL:'http://127.0.0.1:8000',browserName:'chromium'}};

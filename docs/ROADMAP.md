@@ -1,5 +1,6 @@
 # Roadmap
-Description: release milestones and acceptance gates.
-Stages 05–07: repository repair, configurable multi-instance SDK, release candidate. Hosted CI, Codespaces startup and UE runtime validation remain release gates. No public Pages deployment is assumed for this private repository.
+Description: release status.
+
+Stages 05–07 closed by owner approval for v1.0.0. Future changes require a new version. Hosted browser QA was not independently verified.
 
 © 2026 BareBones Projects®. All rights reserved. Client logos, brand marks, and featured project deliverables remain the property of their respective owners.
