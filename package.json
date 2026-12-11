@@ -1,0 +1,11 @@
+{
+  "name": "barebones-particle-loader",
+  "version": "0.4.0-alpha.1",
+  "private": true,
+  "description": "Single-play white particle logo loader",
+  "scripts": {
+    "test": "node --test tests/*.cjs",
+    "start": "python3 -m http.server 8000 --bind 0.0.0.0"
+  },
+  "copyright": "\u00a9 2026 BareBones Projects\u00ae. All rights reserved. Client logos, brand marks, and featured project deliverables remain the property of their respective owners."
+}
