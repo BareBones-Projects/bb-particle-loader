@@ -12,3 +12,6 @@ Update this index with every PR affecting this folder. Preserve the skull source
 - `index.html`: Project source or configuration; review and test before changing.
 - `package.json`: Project source or configuration; review and test before changing.
 - `playwright.config.cjs`: Project source or configuration; review and test before changing.
+
+## Preview visibility fix
+`index.html` uses a black page background and a transparent canvas. Keep the white particle engine unchanged.
