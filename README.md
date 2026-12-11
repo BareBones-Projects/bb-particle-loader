@@ -7,7 +7,7 @@
 A dependency-free, transparent, white particle animation that assembles a logo once and holds its final frame. The default mark is the supplied BareBones skull. The source vector retains its original lime color; the canvas uses white.
 
 ## Run locally
-Requires Node 22 and Python 3. Run `npm test`, then `npm start`. Open http://localhost:8000. Use a dark host background to see the white particles. No npm install is needed.
+Requires Node 22 and Python 3. Run `npm test`, then `npm start`. Open http://localhost:8000. The standalone preview now uses a pure black background automatically; the canvas remains transparent. No npm install is needed.
 
 ## GitHub Codespaces
 In [bb-particle-loader](https://github.com/BareBones-Projects/bb-particle-loader), select Code > Codespaces > Create codespace on main. The devcontainer runs tests and starts the server; open forwarded port 8000. If the server is not running, execute `npm start`.
@@ -21,7 +21,7 @@ In [bb-particle-loader](https://github.com/BareBones-Projects/bb-particle-loader
 4. For timing set `data-duration` on the canvas; set `data-resolution` for detail. Default 2800 ms. No replay control or loop is included.
 
 ## Integration
-Copy `src/pile.js` and `src/app.js`, the canvas markup and your logo into a same-origin web host. The engine exposes `mountPile(canvas, mask, options)` with `duration`, `seed`, `onComplete`, `reducedMotion` and optional scheduler. It mounts once per canvas and stops requesting frames when complete. For a dark preview, use browser developer tools to set body background to #111. Reduced-motion users receive the final frame immediately.
+Copy `src/pile.js` and `src/app.js`, the canvas markup and your logo into a same-origin web host. The engine exposes `mountPile(canvas, mask, options)` with `duration`, `seed`, `onComplete`, `reducedMotion` and optional scheduler. It mounts once per canvas and stops requesting frames when complete. For embedding, choose the host background independently. If the local preview is blank, run `git pull origin main` and hard-refresh with Ctrl+Shift+R. Reduced-motion users receive the final frame immediately.
 
 ## Showcase and browser QA
 Open `/demo.html` for independent SVG/PNG loaders and local image upload. Run `npm install --no-save --package-lock=false @playwright/test@1.56.1`, `npx playwright install chromium`, then `npm run test:browser`. CI runs these checks. Release candidate pending hosted QA.
