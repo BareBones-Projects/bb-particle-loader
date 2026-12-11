@@ -1,0 +1,13 @@
+{
+  "name": "BareBones Particle Loader",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-22-bookworm",
+  "features": {
+    "ghcr.io/devcontainers/features/python:1": {}
+  },
+  "forwardPorts": [
+    8000
+  ],
+  "postCreateCommand": "npm test",
+  "postStartCommand": "nohup npm start > /tmp/bb-particle-loader.log 2>&1 &",
+  "copyright": "© 2026 BareBones Projects®. All rights reserved. Client logos, brand marks, and featured project deliverables remain the property of their respective owners."
+}
