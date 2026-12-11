@@ -1,0 +1,3 @@
+// © 2026 BareBones Projects®. All rights reserved. Client logos, brand marks, and featured project deliverables remain the property of their respective owners.
+const {test,expect}=require('@playwright/test');
+test('SVG and PNG finish once with white pixels and transparency',async({page})=>{await page.emulateMedia({reducedMotion:'reduce'});await page.goto('/demo.html');for(const c of await page.locator('canvas').all()){await expect(c).toHaveAttribute('data-complete','true');expect(await c.evaluate(el=>{const a=el.getContext('2d').getImageData(0,0,el.width,el.height).data;let white=0,clear=0;for(let i=0;i<a.length;i+=4){if(a[i+3]===0)clear++;else if(a[i]===255&&a[i+1]===255&&a[i+2]===255&&a[i+3]===255)white++;else return false}return white>0&&clear>0})).toBe(true);}});

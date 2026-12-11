@@ -1,7 +1,9 @@
-# tests production notes
-
-Description: directory inventory and editing guide.
-
-- `pile.test.cjs`: Project file; consult README for usage.
+# tests
+Description: production index for tests.
+Update this index with every PR affecting this folder. Preserve the skull source and single-play behavior.
 
 © 2026 BareBones Projects®. All rights reserved. Client logos, brand marks, and featured project deliverables remain the property of their respective owners.
+
+## Files
+- `tests/alt-productions-tests.md`: Documentation; edit when related behavior changes.
+- `tests/pile.test.cjs`: Project source or configuration; review and test before changing.
