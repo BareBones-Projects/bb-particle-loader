@@ -1,23 +1,15 @@
-.devcontainer/alt-productions-.devcontainer.md
-.devcontainer/devcontainer.json
 CHANGELOG.md
-FOLDER-STRUCTURE.txt
 README.md
 alt-productions-bb-particle-loader.md
-assets/alt-productions-assets.md
 assets/skull.png
 assets/skull.svg
 assets/title.svg
 demo.html
 docs/FOLDER-STRUCTURE.txt
-docs/INTEGRATION.md
 docs/ROADMAP.md
-docs/alt-productions-barebones-particle-loader.md
-docs/alt-productions-docs.md
 docs/change-logo.svg
 index.html
 package.json
-src/alt-productions-src.md
 src/app.js
 src/pile.js
 
