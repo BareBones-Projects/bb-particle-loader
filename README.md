@@ -49,17 +49,11 @@ Place a self-contained SVG or transparent PNG in assets/ and set the canvas attr
 
 The original skull vector remains unchanged. Alpha values at least 128 become white pixels. Fine details may be lost at lower resolutions.
 
-## Integration
-Multiple canvases initialize independently. Listen for the pilecomplete event to coordinate host UI. Reduced-motion users receive the final frame immediately. See [integration guide](docs/INTEGRATION.md) for HTML, React and UE5 browser-widget guidance.
-
 ## Release
-Version 1.0.0 approved by the owner after successful local operation. Production distribution excludes test tooling.
+Version 1.0.0 approved after successful local operations.
 
 ## Troubleshooting
 If the preview is blank, update with git pull origin main and hard-refresh. Check browser console and canvas data-error for image decoding failures. Serve over HTTP rather than opening files directly.
-
-## Project structure
-See [file inventory](FOLDER-STRUCTURE.txt), [roadmap](docs/ROADMAP.md), and folder-level production notes.
 
 ## Credits and rights
 Visual reference: https://codepen.io/jkantner/pen/mydjmxy. Independent implementation. No open-source license grant is implied.
